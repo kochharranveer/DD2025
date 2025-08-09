@@ -1,0 +1,120 @@
+// app/layout.tsx
+import type { Metadata } from 'next'
+import { Manrope } from 'next/font/google'
+import './globals.css'
+
+export const metadata: Metadata = {
+  title: 'Conquest Demo Day',
+  description: 'Live check-in and schedule',
+  generator: 'v0.dev',
+}
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  variable: '--font-manrope',
+  display: 'swap',
+})
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
+  return (
+    <html lang="en" className={manrope.className}>
+      <body>{children}</body>
+    </html>
+  )
+}
+
+// app/globals.css
+@layer base {
+  .font-proxima {
+    font-family: "Proxima Nova", var(--font-manrope), ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    font-feature-settings: "ss01" 1, "ss02" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+// app/page.tsx
+import { cn } from '@/lib/utils'
+import { Card, CardTitle } from '@/components/ui/card'
+import { Separator } from '@/components/ui/separator'
+
+export default function Page() {
+  return (
+    <div className="container mx-auto py-10">
+      <main className={cn('min-h-screen w-full')}>
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight font-proxima">
+          Conquest Demo Day
+        </h1>
+        <Separator className="my-10" />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-base text-neutral-200 font-proxima">
+              Current Session
+            </CardTitle>
+            {/* Content for Current Session */}
+          </Card>
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-base text-neutral-200 font-proxima">
+              Next Session
+            </CardTitle>
+            {/* Content for Next Session */}
+          </Card>
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-base text-neutral-200 font-proxima">
+              Checked-in Attendees
+            </CardTitle>
+            {/* Content for Checked-in Attendees */}
+          </Card>
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-base text-neutral-200 font-proxima">
+              Awaiting Check-in
+            </CardTitle>
+            {/* Content for Awaiting Check-in */}
+          </Card>
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-neutral-200 font-proxima">
+              Full Day Schedule
+            </CardTitle>
+            {/* Content for Full Day Schedule */}
+          </Card>
+        </div>
+      </main>
+    </div>
+  )
+}
+
+// app/checked/page.tsx
+import { cn } from '@/lib/utils'
+import { Card, CardTitle } from '@/components/ui/card'
+import { Separator } from '@/components/ui/separator'
+
+export default function CheckedPage() {
+  return (
+    <div className="container mx-auto py-10">
+      <main className={cn('min-h-screen w-full')}>
+        <h1 className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight font-proxima">
+          Checked-in Attendees
+        </h1>
+        <Separator className="my-10" />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-neutral-200 font-proxima">
+              Session Details
+            </CardTitle>
+            {/* Content for Session Details */}
+          </Card>
+          <Card>
+            <CardTitle className="flex items-center gap-2 text-neutral-200 font-proxima">
+              Attendee List
+            </CardTitle>
+            {/* Content for Attendee List */}
+          </Card>
+        </div>
+      </main>
+    </div>
+  )
+}

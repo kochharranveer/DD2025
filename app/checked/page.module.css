@@ -1,0 +1,36 @@
+@reference 'tailwindcss';
+/* Checked page styles (app/checked/page.module.css) */
+
+.page { @apply min-h-screen bg-black text-white p-6 md:p-10; }
+.container { @apply max-w-7xl mx-auto; }
+.backLink { @apply inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors mb-4; }
+.title { @apply text-3xl font-bold text-white; }
+.meta { @apply text-gray-400 mt-2; }
+
+.card { @apply bg-[#A6A6A6]/10 border-[#A6A6A6]/20; }
+.cardTitle { @apply text-gray-200; }
+
+.loadingWrap { @apply flex items-center justify-center py-12; }
+.spinner { @apply h-8 w-8 animate-spin rounded-full border-4 border-gray-600 border-t-orange-500; }
+.emptyState { @apply text-center py-12; }
+.emptyText { @apply text-gray-400 text-lg; }
+
+.tableWrap { @apply overflow-x-auto; }
+.table { @apply w-full; }
+.headerRow { @apply border-[#A6A6A6]/30; }
+.headerCell { @apply text-gray-300 cursor-pointer hover:text-white transition-colors; }
+.headerCellStatic { @apply text-gray-300; }
+.bodyRow { @apply border-[#A6A6A6]/30 hover:bg-[#A6A6A6]/10 transition-colors; }
+.cellTitle { @apply font-medium text-white; }
+.cell { @apply text-gray-300; }
+
+.sortIcon { @apply h-4 w-4; }
+.externalLink { @apply inline-flex items-center gap-1 text-blue-400 hover:text-blue-300 transition-colors; }
+.headerWrap { @apply mb-8 md:mb-10; }
+.headerCellContent { @apply flex items-center gap-2; }
+.iconSmall { @apply h-4 w-4; }
+.smallIcon { @apply h-3 w-3; } 
+/* Sort modifiers */
+.isActive { @apply text-white underline underline-offset-4 decoration-[#FB723D]; }
+.isAsc { }
+.isDesc { } 

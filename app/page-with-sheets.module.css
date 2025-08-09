@@ -1,0 +1,57 @@
+@reference 'tailwindcss';
+/* Page with sheets styles (app/page-with-sheets.module.css) */
+
+.page { @apply min-h-screen w-full; background-color: #000000; }
+.header { @apply mx-auto max-w-6xl px-4 pt-10 pb-6 text-center; }
+.title { @apply text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight; color: #ff723d; }
+.subtitle { @apply mt-3 text-sm sm:text-base text-neutral-300; }
+.fontMedium { @apply font-medium; }
+.separator { @apply mx-2; }
+
+.bannerWrapper { @apply mx-auto max-w-5xl px-4; }
+.banner { @apply rounded-md px-4 py-3 text-sm font-medium; box-shadow: 0_0_0_1px_rgba(255,114,61,0.4); color: #ff723d; }
+
+.section { @apply mx-auto max-w-6xl px-4 pb-16 pt-8 space-y-10; }
+.twoColGrid { @apply grid grid-cols-1 md:grid-cols-2 gap-6; }
+.liveGrid { @apply grid grid-cols-1 lg:grid-cols-2 gap-6; }
+
+.card { @apply border-0; }
+.cardHeader { @apply pb-2; }
+.cardContent { @apply space-y-3; }
+.cardTitle { @apply flex items-center gap-2 text-base text-neutral-200; }
+.cardTitleText { @apply text-neutral-200; }
+
+.iconSpan { @apply inline-flex items-center justify-center rounded-full; }
+.iconSmall { @apply size-4; }
+.iconMedium { @apply size-6; }
+
+.sessionBox { @apply rounded-lg p-4 md:p-5 border; }
+.sessionTitle { @apply text-xl md:text-2xl font-semibold text-white; }
+.sessionSpeakers { @apply mt-1 text-neutral-300; }
+.sessionTime { @apply mt-3 inline-flex items-center gap-2 text-sm text-neutral-300; }
+
+.emptyState { @apply text-neutral-400 text-center py-8; }
+.centerSpinner { @apply flex items-center justify-center py-8; }
+.spinner { @apply animate-spin text-neutral-400; }
+.spinnerMedium { @apply size-6 animate-spin text-neutral-400; }
+.spinnerSmall { @apply size-4 animate-spin; }
+.emptyStateText { @apply text-center py-8 text-neutral-400; }
+
+.headerRow { @apply flex items-center justify-between; }
+.badgeSecondary { @apply ml-2; }
+.refreshBtn { @apply p-2 hover:bg-neutral-800 rounded-md transition-colors; }
+
+.scroll { @apply h-64; }
+.list { @apply space-y-2; }
+.listItem { @apply flex items-center justify-between p-3 rounded-lg border border-neutral-800 hover:border-neutral-700 transition-colors; }
+.personName { @apply font-medium text-white; }
+.personEmail { @apply text-sm text-neutral-400; }
+
+.actionBtn { @apply px-3 py-1 text-sm text-white rounded-md transition-colors disabled:opacity-50; }
+.actionBtnGreen { @apply bg-green-600 hover:bg-green-700; }
+.actionBtnRed { @apply bg-red-600 hover:bg-red-700; }
+
+.tableHead { @apply text-neutral-300; }
+.tableCellMono { @apply font-mono text-neutral-300; }
+.tableCellTitle { @apply text-white; }
+.tableCellText { @apply text-neutral-300; } 
